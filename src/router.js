@@ -11,7 +11,8 @@ const routes = [
   { path: '/', component: HomePage },
   { path: '/about', component: AboutPage },
   { path: '/blog/:id', component: BlogViewPage },
-  { path: '/blog', component: BlogHomePage },
+  { path: '/blog', component: BlogHomePage, meta: { list: 'listed' } },
+  { path: '/staging', component: BlogHomePage, meta: { list: 'staging' } },
   { path: '/projects', component: ProjectPage },
   { path: '/media', component: MediaPage },
 ]

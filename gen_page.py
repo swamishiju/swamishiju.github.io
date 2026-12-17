@@ -8,8 +8,17 @@ out_dir = ""
 if sys.argv[1] == "build":
     out_dir = "temp_dist"
 
+def parse_date(date):
+    for fmt in ("%b %d,%Y", "%B %d,%Y"):
+        try:
+            return datetime.strptime(date, fmt)
+        except ValueError:
+            continue
+    raise ValueError(f"Unrecognized date: {date}")
+
+
 fc = 0
-registered = {"registered": {}, "listed": []}
+registered = {"registered": {}, "listed": [], "staging": []}
 for root, dirs, files in os.walk("posts"):
     for dir in dirs:
         os.makedirs(os.path.join(out_dir, root, dir), exist_ok=True)
@@ -25,6 +34,7 @@ for root, dirs, files in os.walk("posts"):
                 "tags": [],
                 "abstract": ":(",
                 "listed": False,
+                "staging": False,
                 "external": False,
                 "path": os.path.join(root, os.path.splitext(file)[0] + ".json"),
             }
@@ -43,6 +53,8 @@ for root, dirs, files in os.walk("posts"):
                         file_item["title"] = x[6:].strip()
                     elif x[:6].lower() == "listed":
                         file_item["listed"] = True
+                    elif x[:7].lower() == "staging":
+                        file_item["staging"] = True
                     elif x[:9].lower() == "external:":
                         file_item["external"] = True
                         file_item["tags"].append("External")
@@ -62,16 +74,18 @@ for root, dirs, files in os.walk("posts"):
                 + "_"
                 + sha256(root.encode()).digest()[:5].hex()
             )
+            post_date = parse_date(file_item["date"])
             if file_item["listed"]:
-                registered["listed"].append(
-                    (post_id, datetime.strptime(file_item["date"], "%b %d,%Y"))
-                )
+                registered["listed"].append((post_id, post_date))
+            if file_item["staging"]:
+                registered["staging"].append((post_id, post_date))
             registered["registered"][post_id] = file_item
             fc += 1
 
-registered["listed"] = list(
-    map(lambda e: e[0], sorted(registered["listed"], key=lambda e: e[1], reverse=True))
-)
+for key in ("listed", "staging"):
+    registered[key] = list(
+        map(lambda e: e[0], sorted(registered[key], key=lambda e: e[1], reverse=True))
+    )
 with open("posts/registered.json", "w") as f:
     json.dump(registered, f, indent=4)
 print(f"[*] {fc} posts registered")
