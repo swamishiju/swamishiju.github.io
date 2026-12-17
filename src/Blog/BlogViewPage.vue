@@ -6,9 +6,18 @@ import { Marked } from 'marked'
 import { markedHighlight } from "marked-highlight";
 import DOMPurify from 'dompurify'
 import hljs from 'highlight.js/lib/core';
+
 import f90 from 'highlight.js/lib/languages/fortran';
-import 'highlight.js/styles/base16/black-metal-mayhem.css';
+import bash from 'highlight.js/lib/languages/bash';
+import plaintext from 'highlight.js/lib/languages/plaintext';
+import diff from 'highlight.js/lib/languages/diff';
+
+import 'highlight.js/styles/base16/synth-midnight-terminal-dark.css';
+
 hljs.registerLanguage('f90', f90);
+hljs.registerLanguage('diff', diff);
+hljs.registerLanguage('bash', bash);
+hljs.registerLanguage('plaintext', plaintext);
 
 const route = useRoute()
 

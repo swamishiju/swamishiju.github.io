@@ -9,6 +9,8 @@
 - [ ] The Sailor Who Fell from Grace with the Sea - Yukio Mishima _(Tq M for the rec)_
 - [X] ~The Death of Ivan Ilyich - Leo Tolstoy~
 - [X] ~Crime and Punishment - Fyodor Dostoevsky~
+- [ ] A Shining - Jon Fosse
+- [ ] The Fall - Albert Camus
 
 #### Social
 - [ ] East of Eden - John Steinbeck _(It is apparently getting a movie now xD)_
@@ -26,7 +28,7 @@
 - [ ] The Wasp Factory - Iain Banks
 - [ ] The Exorcist - William Peter Blatty
 
-#### Mythological / Lovecraftian
+#### Mythological / Lovecraftian / Horror
 - [X] ~American Gods - Neil Gaiman _(His depiction of women is distateful...how shocking)_~
 - [ ] House of Leaves - Mark Z. Danielewski _(Not starting this until I have a month of free time)_
 - [ ] The Third Policeman - Flann O'Brien
@@ -38,11 +40,15 @@
     - [ ] Absolution _(I did not know there was a 4th book)_
     - [ ] Abdication _(Whenever this decides to get released)_
 - [X] ~There Is No Antimemetics Division - qntm~
+- [ ] Darker Days - Thomas Olde Heuvelt
 
 #### Funny
 - [ ] Candid - Voltaire
 - [ ] Good Omens - Terry Pratchett and Neil Gaiman _(Peak show)_
 - [ ] Discworld Series - Terry Pratchett _(Pratchett is genius for this)_
+
+#### Historical / Biography / Memoir
+- [ ] Cicero Trilogy - Robert Harris
 
 #### I have a lot of Stephen King to get through
 
@@ -92,3 +98,13 @@
 - [ ] Black Swan - Darren Aronofsky,
 - [ ] 2001: A Space Odyssey - Stanley Kubrick
 - [ ] The Shining - Stanley Kubrick
+- [ ] Comet - Sam Esmail _(I'm shocked I never looked into the guy that made Mr.Robot)_
+- [ ] Call Me By Your Name - Luca Guadagnino
+
+
+
+
+
+Red Rising
+The girl with all the gifts
+Traitor baru
