@@ -10,10 +10,10 @@ Day 2 of working on emulating MSPM0L2228 on QEMU cuz I'm bored and eCTF QoL
 # Day-2
 
 I got the TRNG peripheral up and running today, setting up register address
-stuff was annoying so I gave my HAL code and some basic addressing stuff I
-handwrote wrote to an LLM and got decent code-gen. Cleaned that up a bit and
-simplified implementation logic (the health tests are non-existant and rng is
-always ready). I did make a field for `IMASK` and `RIS` but I think we
+stuff was annoying so I gave the SVD, my HAL code and some basic addressing
+stuff I handwrote wrote to an LLM and got decent code-gen. Cleaned that up a
+bit and simplified implementation logic (the health tests are non-existant and
+rng is always ready). I did make a field for `IMASK` and `RIS` but I think we
 could've managed without it also. I could implement proper IRQ but that
 headache is for future me. This the current state struct, the reset logic is a
 bit scuffy but I think its fine.

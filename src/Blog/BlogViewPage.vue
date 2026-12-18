@@ -8,6 +8,7 @@ import DOMPurify from 'dompurify'
 import hljs from 'highlight.js/lib/core';
 
 import bash from 'highlight.js/lib/languages/bash';
+import c from 'highlight.js/lib/languages/c';
 import diff from 'highlight.js/lib/languages/diff';
 import f90 from 'highlight.js/lib/languages/fortran';
 import plaintext from 'highlight.js/lib/languages/plaintext';
@@ -16,6 +17,7 @@ import rust from 'highlight.js/lib/languages/rust';
 import 'highlight.js/styles/base16/synth-midnight-terminal-dark.css';
 
 hljs.registerLanguage('bash', bash);
+hljs.registerLanguage('c', c);
 hljs.registerLanguage('diff', diff);
 hljs.registerLanguage('f90', f90);
 hljs.registerLanguage('plaintext', plaintext);
