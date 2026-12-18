@@ -121,4 +121,6 @@ Good debugging run
                    -d int,guest_errors
 ```
 
+The QEMU Object Model is really interesting, worth a deep dive sometime later.
+
 The Bee - Amorphis ... o7
