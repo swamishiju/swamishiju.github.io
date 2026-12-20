@@ -127,7 +127,7 @@ fn main() -> ! {
 
 ## Some closing thoughts for the day
 
-Picocom is nice but I have quite gotten the hang of it yet - it also kinda
+Picocom is nice but I haven't quite gotten the hang of it yet - it also kinda
 messes with my tmux prefix but it's an easy fix, I still need to implement
 DMA for UART (well not really but it would be nice to have our 26' design
 emulated). Other than that I think AES is the next big target.

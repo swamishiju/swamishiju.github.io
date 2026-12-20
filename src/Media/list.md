@@ -19,6 +19,9 @@
 - [ ] Blood Meridian - Cormac McCarthy _(Wendigoon's video on it is phenomenal)_
 - [X] ~1984 - George Orwell~
 - [ ] Fahrenheit 451 - Ray Bradbury
+- [ ] Red Rising – Pierce Brown	Dystopian
+- [ ] The Girl with All the Gifts – M. R. Carey
+- [ ] The Traitor Baru Cormorant – Seth Dickinson
 
 #### Gothic
 - [ ] The Picture of Dorian Gray - Oscar Wilde
@@ -101,10 +104,3 @@
 - [ ] Comet - Sam Esmail _(I'm shocked I never looked into the guy that made Mr.Robot)_
 - [ ] Call Me By Your Name - Luca Guadagnino
 
-
-
-
-
-Red Rising
-The girl with all the gifts
-Traitor baru
